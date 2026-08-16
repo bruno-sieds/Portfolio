@@ -1,0 +1,42 @@
+/* font import of the font I want */
+@font-face{
+    font-family: "Merienda";
+    src: url("CroissantOne.ttf");
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Merienda";
+  /*temporary bg-color*/
+  background-color: #EEEEEE;
+}
+
+/* the very cool and awesome NAVBAR CONTENT*/
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 1rem;
+  overflow: hidden;
+  background-color: #232931;
+}
+
+ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: #4ECCA3;
+  text-align: center;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+ul li a:hover {
+  background-color: #111111;
+  color: #EEEEEE;
+  transition: 0.5s;  
+}
